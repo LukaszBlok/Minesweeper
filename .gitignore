@@ -1,0 +1,28 @@
+## Build results
+bin/
+obj/
+out/
+
+## Visual Studio user files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio cache/options directory
+.vs/
+
+## NuGet
+*.nupkg
+packages/
+!packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Logs
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
